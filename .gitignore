@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+agileflow-server/dist/
+agileflow-client/.next/
+agileflow-client/out/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+agileflow-server/.env
+agileflow-client/.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# TypeScript cache
+*.tsbuildinfo

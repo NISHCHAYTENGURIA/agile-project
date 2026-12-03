@@ -1,0 +1,13 @@
+{
+  "name": "agileflow-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm --prefix agileflow-server run dev",
+    "dev:client": "npm --prefix agileflow-client run dev",
+    "build:server": "npm --prefix agileflow-server run build",
+    "build:client": "npm --prefix agileflow-client run build",
+    "test:server": "npm --prefix agileflow-server test",
+    "seed": "npm --prefix agileflow-server run seed"
+  }
+}
